@@ -46,7 +46,7 @@ cargo run --release -- start
 _Note: Approving package on [Chocolatey](https://chocolatey.org/packages/git-open/#versionhistory) takes a couple of days to be available for public downloads. In case you see any release version on Github as pending approval on Chocolatey you should download the standalone binary (`tar.gz`) from [release](https://github.com/KaustubhPatange/git-open/releases) section & replace it with the one located here `C:\ProgramData\chocolatey\lib\git-open`._
 
 ```
-choco install git-open
+choco install git-open version 0.1.0
 ```
 
 You can always download the binary (`tar.gz`) for your OS from the [release](https://github.com/KaustubhPatange/aow/releases) section > extract it into a folder & add the directory to the `PATH` environment variable.
